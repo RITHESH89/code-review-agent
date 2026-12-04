@@ -1,4 +1,8 @@
-"
+"""
+Code Review Agent using LangChain.
+
+Reviews Python code for bugs, security issues, style violations, and
+suggests improvements. Accepts a file path or inline code snippet.
 .
 
 Usage:
