@@ -1,8 +1,7 @@
 """
 Code Review Agent using LangChain.
 
-Reviews Python code for bugs, security issues, style violations, and
-suggests .  .
+Reviews Python code for bugs, security issues, style violations, and .  .
 
 Usage:
     python agent.py --file path/to/code.py
