@@ -1,5 +1,5 @@
 """
-Code Review Agent using
+Code Review Agent
 .
 
 Usage:
