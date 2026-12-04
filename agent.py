@@ -1,5 +1,5 @@
 """
-Code Review Agent using LangChain.
+Code Review Agent using
 .
 
 Usage:
