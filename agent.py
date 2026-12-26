@@ -1,5 +1,5 @@
 """
-Code Review Agent  
+Code Review   
 
 Reviews Python code for bugs, security issues, style violations, and
 suggests improvements. Accepts a file path or inline code snippet.
